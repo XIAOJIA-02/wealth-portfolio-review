@@ -1,0 +1,10 @@
+ticker,name,asset_class,sector_assumed,weight_pct,notional_usd_at_100k
+GOOG,Alphabet Inc. Class C,equity,Communication Services,33.1,33100
+SPCX,SpaceX,equity,Industrials (Aerospace),20.8,20800
+MMF,Money-market fund (cash sweep),cash,Cash,17.4,17400
+TSLA,Tesla,equity,Consumer Discretionary,9.3,9300
+INTC,Intel,equity,Information Technology,8.9,8900
+ANT,Anthropic PBC,equity,Information Technology,3.4,3400
+NVDA,NVIDIA,equity,Information Technology,3.0,3000
+SPY,SPDR S&P 500 ETF Trust,etf,Diversified (US large cap),2.9,2900
+GFS,GlobalFoundries,equity,Information Technology,1.2,1200

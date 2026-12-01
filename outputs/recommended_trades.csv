@@ -1,0 +1,19 @@
+option,ticker,action,amount_usd
+1 Gradual,GOOG,SELL,13100
+1 Gradual,SPCX,SELL,8800
+1 Gradual,MMF,SELL,5400
+1 Gradual,SPY,BUY,27300
+2 IPS-compliant,GOOG,SELL,23100
+2 IPS-compliant,SPCX,SELL,12800
+2 IPS-compliant,MMF,SELL,7400
+2 IPS-compliant,TSLA,SELL,1300
+2 IPS-compliant,INTC,SELL,2900
+2 IPS-compliant,SPY,BUY,47500
+3 Defensive,GOOG,SELL,25100
+3 Defensive,SPCX,SELL,15800
+3 Defensive,MMF,SELL,2400
+3 Defensive,TSLA,SELL,4300
+3 Defensive,INTC,SELL,3900
+3 Defensive,ANT,SELL,400
+3 Defensive,SPY,BUY,53100
+3 Defensive,GFS,SELL,1200

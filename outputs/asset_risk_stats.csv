@@ -1,0 +1,9 @@
+ticker,observations,start,ann_vol_pct,max_drawdown_pct,beta_vs_spy,note
+GOOG,475,2025-01-03,33.0,-33.8,1.09,
+SPCX,115,2026-06-12,78.3,-46.3,2.14,short history (~5 months)
+TSLA,474,2025-01-03,56.3,-48.2,2.16,
+INTC,474,2025-01-03,77.2,-63.6,2.12,
+ANT,4,2026-11-19,,,,insufficient history - proxied by NVDA
+NVDA,475,2025-01-03,50.8,-47.5,2.05,
+SPY,474,2025-01-03,17.6,-19.0,1.0,
+GFS,475,2025-01-03,56.7,-60.5,1.82,

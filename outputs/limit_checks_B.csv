@@ -1,0 +1,83 @@
+rule,item,weight_pct,limit_pct,breach,gap_pp,crypto_share_pct
+single_name_max_pct,GOOG,33.1,10,True,23.1,0
+single_name_max_pct,SPCX,20.8,10,True,10.8,0
+single_name_max_pct,TSLA,9.3,10,False,-0.7,0
+single_name_max_pct,INTC,8.9,10,False,-1.1,0
+single_name_max_pct,ANT,3.4,10,False,-6.6,0
+single_name_max_pct,NVDA,3.0,10,False,-7.0,0
+single_name_max_pct,GFS,1.2,10,False,-8.8,0
+sector_max_pct,Communication Services,33.1,30,True,3.1,0
+sector_max_pct,Consumer Discretionary,9.3,30,False,-20.7,0
+sector_max_pct,Industrials (Aerospace),20.8,30,False,-9.2,0
+sector_max_pct,Information Technology,16.5,30,False,-13.5,0
+cash_max_pct,Cash,17.4,15,True,2.4,0
+cash_min_pct,Cash,17.4,5,False,12.4,0
+crypto_max_pct,Crypto (total),0.0,10,False,-10.0,0
+single_name_max_pct,GOOG,29.790000000000003,10,True,19.8,10
+single_name_max_pct,SPCX,18.720000000000002,10,True,8.7,10
+single_name_max_pct,TSLA,8.370000000000001,10,False,-1.6,10
+single_name_max_pct,INTC,8.01,10,False,-2.0,10
+single_name_max_pct,ANT,3.06,10,False,-6.9,10
+single_name_max_pct,NVDA,2.7,10,False,-7.3,10
+single_name_max_pct,GFS,1.08,10,False,-8.9,10
+single_name_max_pct,SOL,5.0,10,False,-5.0,10
+single_name_max_pct,DOGE,3.0,10,False,-7.0,10
+single_name_max_pct,TRUMP,2.0,10,False,-8.0,10
+sector_max_pct,Communication Services,29.790000000000003,30,False,-0.2,10
+sector_max_pct,Consumer Discretionary,8.370000000000001,30,False,-21.6,10
+sector_max_pct,Industrials (Aerospace),18.720000000000002,30,False,-11.3,10
+sector_max_pct,Information Technology,14.85,30,False,-15.2,10
+cash_max_pct,Cash,15.659999999999998,15,True,0.7,10
+cash_min_pct,Cash,15.659999999999998,5,False,10.7,10
+crypto_max_pct,Crypto (total),10.0,10,False,0.0,10
+single_name_max_pct,GOOG,26.480000000000004,10,True,16.5,20
+single_name_max_pct,SPCX,16.64,10,True,6.6,20
+single_name_max_pct,TSLA,7.440000000000001,10,False,-2.6,20
+single_name_max_pct,INTC,7.120000000000001,10,False,-2.9,20
+single_name_max_pct,ANT,2.72,10,False,-7.3,20
+single_name_max_pct,NVDA,2.4000000000000004,10,False,-7.6,20
+single_name_max_pct,GFS,0.96,10,False,-9.0,20
+single_name_max_pct,SOL,10.0,10,False,0.0,20
+single_name_max_pct,DOGE,6.0,10,False,-4.0,20
+single_name_max_pct,TRUMP,4.0,10,False,-6.0,20
+sector_max_pct,Communication Services,26.480000000000004,30,False,-3.5,20
+sector_max_pct,Consumer Discretionary,7.440000000000001,30,False,-22.6,20
+sector_max_pct,Industrials (Aerospace),16.64,30,False,-13.4,20
+sector_max_pct,Information Technology,13.200000000000001,30,False,-16.8,20
+cash_max_pct,Cash,13.92,15,False,-1.1,20
+cash_min_pct,Cash,13.92,5,False,8.9,20
+crypto_max_pct,Crypto (total),20.0,10,True,10.0,20
+single_name_max_pct,GOOG,19.86,10,True,9.9,40
+single_name_max_pct,SPCX,12.48,10,True,2.5,40
+single_name_max_pct,TSLA,5.58,10,False,-4.4,40
+single_name_max_pct,INTC,5.34,10,False,-4.7,40
+single_name_max_pct,ANT,2.04,10,False,-8.0,40
+single_name_max_pct,NVDA,1.7999999999999998,10,False,-8.2,40
+single_name_max_pct,GFS,0.72,10,False,-9.3,40
+single_name_max_pct,SOL,20.0,10,True,10.0,40
+single_name_max_pct,DOGE,12.0,10,True,2.0,40
+single_name_max_pct,TRUMP,8.0,10,False,-2.0,40
+sector_max_pct,Communication Services,19.86,30,False,-10.1,40
+sector_max_pct,Consumer Discretionary,5.58,30,False,-24.4,40
+sector_max_pct,Industrials (Aerospace),12.48,30,False,-17.5,40
+sector_max_pct,Information Technology,9.9,30,False,-20.1,40
+cash_max_pct,Cash,10.44,15,False,-4.6,40
+cash_min_pct,Cash,10.44,5,False,5.4,40
+crypto_max_pct,Crypto (total),40.0,10,True,30.0,40
+single_name_max_pct,GOOG,13.240000000000002,10,True,3.2,60
+single_name_max_pct,SPCX,8.32,10,False,-1.7,60
+single_name_max_pct,TSLA,3.7200000000000006,10,False,-6.3,60
+single_name_max_pct,INTC,3.5600000000000005,10,False,-6.4,60
+single_name_max_pct,ANT,1.36,10,False,-8.6,60
+single_name_max_pct,NVDA,1.2000000000000002,10,False,-8.8,60
+single_name_max_pct,GFS,0.48,10,False,-9.5,60
+single_name_max_pct,SOL,30.0,10,True,20.0,60
+single_name_max_pct,DOGE,18.0,10,True,8.0,60
+single_name_max_pct,TRUMP,12.0,10,True,2.0,60
+sector_max_pct,Communication Services,13.240000000000002,30,False,-16.8,60
+sector_max_pct,Consumer Discretionary,3.7200000000000006,30,False,-26.3,60
+sector_max_pct,Industrials (Aerospace),8.32,30,False,-21.7,60
+sector_max_pct,Information Technology,6.6000000000000005,30,False,-23.4,60
+cash_max_pct,Cash,6.96,15,False,-8.0,60
+cash_min_pct,Cash,6.96,5,False,2.0,60
+crypto_max_pct,Crypto (total),60.0,10,True,50.0,60

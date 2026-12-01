@@ -1,0 +1,6 @@
+rule,applies_to,limit_pct,rationale
+single_name_max_pct,individual stocks and crypto tokens (broad index ETFs exempt),10,concentration cap per issuer
+sector_max_pct,any one sector (cash and diversified funds excluded),30,share of total portfolio
+cash_min_pct,cash / money-market,5,liquidity buffer inside the account
+cash_max_pct,cash / money-market,15,avoid excess cash drag
+crypto_max_pct,"all crypto, share of total wealth",10,speculative sleeve cap (scenario B only)

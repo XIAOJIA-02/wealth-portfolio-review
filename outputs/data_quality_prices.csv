@@ -1,0 +1,7 @@
+check,result
+Weekend rows (not trading days),0
+Stale rows (all 6 core prices identical to the day before),2
+"Daily moves >15% in core names (kept, flagged for review)",14
+Price history start / end,2025-01-03 to 2026-11-27
+SPCX first price,2026-06-12
+ANT first price / observations,2026-11-19 / 5

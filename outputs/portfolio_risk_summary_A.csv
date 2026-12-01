@@ -1,0 +1,8 @@
+metric,value
+Window,2026-06-15 to 2026-11-25 (115 trading days)
+Portfolio annualised volatility %,33.5
+Max drawdown of constant-mix portfolio %,-30.4
+1-day 95% historical VaR % (of total),4.44
+Worst single day %,-5.53
+Top-2 holdings share of risk %,63.9
+Caveat,SPCX ~5 months of history; ANT proxied by NVDA; cash held at 0 return

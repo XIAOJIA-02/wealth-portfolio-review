@@ -1,0 +1,5 @@
+option,volatility_pct,beta_vs_spy,loss_if_spy_minus20_pct,loss_in_2025_replay_pct,largest_single_stock_pct,cash_pct,ips_breaches
+0 Current,33.5,1.38,-27.6,-24.8,33.1,17.4,4.0
+1 Gradual,28.9,1.32,-26.4,-23.5,20.0,12.0,2.0
+2 IPS-compliant,25.0,1.24,-24.8,-22.2,10.0,10.0,0.0
+3 Defensive,21.4,1.09,-21.8,-19.7,8.0,15.0,0.0
