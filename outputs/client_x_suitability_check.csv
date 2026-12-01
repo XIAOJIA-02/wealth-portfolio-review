@@ -1,0 +1,7 @@
+item,value
+Portfolio value (SGD),129000
+Loss if the market falls 20% (% of portfolio),27.6
+Loss if the market falls 20% (SGD),35604
+Loss as % of portfolio + cash outside it,20.5
+Illustrative tolerance of the FINAL profile (%),-20
+Current portfolio within tolerance?,NO

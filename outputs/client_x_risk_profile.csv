@@ -1,0 +1,10 @@
+item,value,result,note
+Willingness score (0-100),77.5,Growth,from risk_questionnaire.csv
+Capacity score (0-100),60.0,Balanced,from client facts
+  capacity factor: Horizon to first big goal (years),13.0,4/5,
+  capacity factor: Dependants (spouse + children),3,1/5,
+  capacity factor: Cash outside portfolio (months of spending),5.0,4/5,
+  capacity factor: Mortgage payment / gross income (%),24.9,4/5,
+"  capacity factor: Income stability (employee, one main earner)",assumed,3/5,
+  capacity factor: Existing life cover / total need (%),30.0,2/5,
+FINAL profile (lower of the two),60.0,Balanced,illustrative max drawdown tolerance -20%

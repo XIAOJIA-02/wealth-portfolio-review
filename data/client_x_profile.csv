@@ -1,0 +1,21 @@
+key,value,unit,note
+client_age,38,years,fictional client
+spouse_age,36,years,
+children_ages,"5;2",years,two dependants
+client_gross_income,150000,SGD/yr,assumption
+spouse_gross_income,60000,SGD/yr,part-time; assumption
+household_monthly_spending,9000,SGD/month,includes mortgage; assumption
+mortgage_outstanding,800000,SGD,assumption
+mortgage_rate,0.035,per year,assumption
+mortgage_years_left,22,years,assumption
+cash_outside_portfolio,45000,SGD,emergency fund held in savings; assumption
+portfolio_usd,100000,USD,Portfolio A weights scaled to notional US$100k
+usd_sgd,1.29,SGD per USD,assumed rate for illustration
+existing_term_life_cover,500000,SGD,employer group cover; assumption (lost if the client leaves the job)
+existing_education_savings,20000,SGD,assumption
+education_cost_per_child_today,100000,SGD,assumption (today's money)
+education_inflation,0.03,per year,assumption
+education_start_age,18,years,
+assumed_net_return_education,0.04,per year,assumption for a balanced mix
+income_replacement_years,10,years,assumption for the protection need
+emergency_fund_months,6,months,target

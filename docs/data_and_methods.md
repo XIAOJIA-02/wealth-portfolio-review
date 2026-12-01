@@ -3,7 +3,7 @@
 ## Sources (kept private, not in this repository)
 
 - Monthly statements from a Singapore broker, Nov 2025 to Oct 2026, and the 2025 annual dividend statement.
-- Contract notes for trades on 5, 6, 10, 18, 19, 20 and 24 Nov 2026.
+- Contract notes for trades on 18, 19, 20 and 24 Nov 2026.
 - App screenshots: holdings and transaction history (27 Nov 2026) and the cash-sweep balance.
 
 ## How the weights were built

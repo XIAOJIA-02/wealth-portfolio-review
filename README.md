@@ -73,6 +73,21 @@ Suggested path: reach option 2 in two steps (gradual trims, review after a quart
 
 Reading it: counting positions makes the portfolio look *more* diversified as crypto grows (effective holdings rises), but the largest single risk moves from a mega-cap stock to one token, and the cash buffer shrinks. Position count alone is a poor measure of diversification. Sleeve split assumed: SOL 50% / DOGE 30% / TRUMP 20% ([data/crypto_sleeve_assumption.csv](data/crypto_sleeve_assumption.csv)).
 
+## Part 2: a client case (fictional client, same portfolio)
+
+Part 1 starts from a portfolio. Part 2 starts from a client: a fictional 38-year-old with a mortgage, two young children and Portfolio A as the investment account. It runs the steps a relationship manager follows before recommending anything: needs analysis, risk profile, suitability check, and a map from needs to product *categories*.
+
+![Client X needs gaps](outputs/chart_client_x_needs.png)
+
+| Finding | Result |
+|---|---|
+| Biggest gaps | Life cover (about S$1.0m), children's education (about S$274k), emergency fund (S$9k) |
+| Risk profile | Willingness: Growth. Capacity: Balanced. **Final = lower = Balanced** (illustrative drawdown tolerance -20%) |
+| Suitability | Current portfolio loses 27.6% in a 20% market fall, so it does **not** fit the profile |
+| Conversation order | Needs and gaps first, then the portfolio, then product categories, then documentation |
+
+Details, product-category table and conversation outline: [docs/04_client_case_and_product_fit.md](docs/04_client_case_and_product_fit.md). All client facts are assumptions ([data/client_x_profile.csv](data/client_x_profile.csv)); no specific bank product is recommended.
+
 ## Repository layout
 
 ```
@@ -80,7 +95,9 @@ data/       scaled weights, draft IPS limits, crypto sleeve assumption (no raw s
 analysis/   snapshot_metrics.py - concentration, sector exposure, limit checks, charts
             risk_metrics.py     - volatility, drawdown, beta, risk contribution, stress tests
             recommendations.py  - target allocations, trade list, risk comparison
-docs/       IPS.md (client profile + limits), data_and_methods.md, 03_client_report (.md/.pdf)
+            client_fna.py       - Part 2: needs gaps, risk profile, suitability check (fictional client)
+docs/       IPS.md (client profile + limits), data_and_methods.md, 03_client_report (.md/.pdf),
+            04_client_case_and_product_fit.md
 outputs/    generated charts and tables
 ```
 
@@ -91,6 +108,7 @@ pip install -r requirements.txt
 python analysis/snapshot_metrics.py   # weights only, no price data needed
 python analysis/risk_metrics.py       # needs data/private/Price_History.csv (not published)
 python analysis/recommendations.py    # same private price file
+python analysis/client_fna.py         # Part 2; reads data/ and the Part 1 outputs
 ```
 
 The price file is a CSV export of daily closes (Google Sheets GOOGLEFINANCE). It is kept out of the repository; the script writes only aggregated results.
@@ -101,6 +119,7 @@ The price file is a CSV export of daily closes (Google Sheets GOOGLEFINANCE). It
 - [ ] USD/SGD effect on an SGD-based investor
 - [x] Stress tests: beta shocks and a Feb-Apr 2025 replay
 - [x] Recommended target allocations and a 2-page client report
+- [x] Client case: needs analysis, risk profile, suitability check, product-category map (fictional client)
 - [ ] Trade-to-position reconciliation checks (middle-office view)
 
 ## Data and privacy
